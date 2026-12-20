@@ -3,8 +3,6 @@
 Java implementation of the "Pay for Treatment" use case for LH Medical Company (LHM), built as an Apache NetBeans (Ant) project.
 It contains the Bridge-pattern billing and payment design, the OCL business rules (BR1 to BR16) enforced in code, and a JUnit test suite of 101 tests.
 
-Student: Helen Moncy Abraham (33151127)
-
 ## Requirements
 - JDK 17 or later
 - Apache NetBeans (any recent version). No other library is needed to run the program; JUnit 4.13.2 and Hamcrest 1.3 are included in `lib/`.
